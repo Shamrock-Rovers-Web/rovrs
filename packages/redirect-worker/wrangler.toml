@@ -3,7 +3,8 @@ main = "src/index.ts"
 compatibility_date = "2025-01-01"
 
 routes = [
-  { pattern = "rov.rs/*", zone_name = "rov.rs" }
+  { pattern = "rov.rs/*", zone_name = "rov.rs" },
+  { pattern = "www.rov.rs/*", zone_name = "rov.rs" }
 ]
 
 [[d1_databases]]
