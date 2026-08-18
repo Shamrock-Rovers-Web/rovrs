@@ -18,12 +18,12 @@
     "deploy:packages": "npm run deploy:redirect-worker",
     "deploy:admin": "wrangler pages deploy admin --project-name rovrs-admin",
     "pages:deploy": "npm run build && wrangler pages deploy admin --project-name rovrs-admin",
-    "test": "npm test",
+    "test": "npm run test:packages && npm run test:admin",
     "lint": "npm run lint:packages && npm run lint:admin",
     "lint:packages": "npm run lint:redirect-worker",
     "lint:admin": "npm run lint:admin",
-    "test:packages": "npm run test:redirect-worker",
-    "test:admin": "npm run test:admin",
+    "test:packages": "npm --workspace=packages/redirect-worker test",
+    "test:admin": "npm --workspace=admin test",
     "test:acceptance": "playwright test"
   },
   "devDependencies": {
